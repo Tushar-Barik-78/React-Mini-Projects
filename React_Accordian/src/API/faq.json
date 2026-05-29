@@ -1,0 +1,33 @@
+[
+  {
+    "id":1,
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a versatile programming language primarily used to create interactive effects within web browsers."
+  },
+  {
+    "id":2,
+    "question": "What is the difference between var, let, and const?",
+    "answer": "var is function-scoped, let and const are block-scoped. const cannot be reassigned, while let and var can."
+  },
+  {
+    "id":3,
+    "question": "What are JavaScript data types?",
+    "answer": "JavaScript has primitive types like string, number, boolean, null, undefined, symbol, and bigint, and non-primitive types like objects and arrays."
+  },
+  {
+    "id":4,
+    "question": "What is a closure in JavaScript?",
+    "answer": "A closure is a function that has access to its outer function’s scope even after the outer function has returned."
+  },
+  {
+    "id":5,
+    "question": "What is the difference between == and ===?",
+    "answer": "== checks for value equality with type coercion, while === checks for both value and type equality."
+  },
+  {
+    "id":6 ,
+    "question": "What is the use of promises in JavaScript?",
+    "answer": "Promises are used to handle asynchronous operations, allowing you to attach callbacks for success (.then) and failure (.catch)."
+  }
+]
+
